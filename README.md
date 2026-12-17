@@ -1,8 +1,8 @@
 # 温疫論（呉有性）原文・私評・現代語訳
 
-明の呉有性（字は又可）『温疫論』（1642年）の原文を、篇ごとの小さな単位に分け、資料間の異同（校異）、注釈、秋吉質『温疫論私評』の評と細注、別本にある偶齋の注、日本語訳、解説を付けて、人にも機械にも読みやすい形にしたもの。
+明の呉有性（字は又可）『温疫論』（1642年）の原文を、篇ごとの小さな単位に分け、資料間の異同（校異）、注釈、秋吉質『温疫論私評』の評と細注、別本にある偶齋の注、日本語訳、解説、英訳を付けて、人にも機械にも読みやすい形にしたもの。
 
-序跋6、上巻50篇、下巻36篇、付録10篇の全102単位について、句読点つきの原文、校異・注釈、注の原文、日本語訳（原文・注の訳と解説）がそろっている。英訳はない。
+序跋6、上巻50篇、下巻36篇、付録10篇の全102単位について、句読点つきの原文、校異・注釈、注の原文、日本語訳（原文・注の訳と解説）、英訳（日本語訳と同じ内容の英語版）がそろっている。
 
 ## 構成
 
@@ -14,6 +14,7 @@
   index.md      篇の一覧
   NNN.md        原文（句読点つき）＋校異・校訂・注釈＋私評の注・偶齋の注（原文）
   NNN.ja.md     日本語訳：原文の訳・注の訳・解説
+  NNN.en.md     英訳：同じ内容の英語版
 ```
 
 - 単位は1篇＝1単位。篇の中の段落は〔§1〕〔§2〕…と番号を付けた（底本の段落のまま。方名の行・薬の行も1段落）。
@@ -40,7 +41,7 @@
 | title | 篇名 |
 | punctuated | 原文に句読点があるか |
 
-訳のファイル（`.ja.md`）の頭には `unit` `clause` `lang` `source`（対応する原文のファイル）、方があれば `formulas` を付けている。
+訳のファイル（`.ja.md` `.en.md`）の頭には `unit` `clause` `lang` `source`（対応する原文のファイル）、方があれば `formulas` を付けている。
 
 ### 訳と解説の書き方
 
@@ -50,6 +51,7 @@
 - 『傷寒論』の条文を引くところは、宋本の条文番号を示した。
 - 意味の取れない字句、字の確かでない人名などは、訳の〔〕と【注釈】に「わかっていること」と「わからないこと」を記した。
 - 訳語と表記は、傷寒論・金匱要略などと同じ方針である。
+- 英訳は日本語訳と同じ単位・同じ節・同じ段落で、原文・注から訳し、日本語訳で意味を確かめた。術語・方剤・生薬の英語は、原則としてこのプロジェクトの用語集に合わせた（方剤・生薬は各単位の初出に「ピンイン（読み; 英名）」）。原文にない字を補った所は [ ] に入れた。日本の人名・書名は日本の読みで書いた（秋吉質 Akiyoshi Tadashi、『温疫論私評』*Onekiron shihyō*）。英訳は2回のチェック（型の一斉点検、独立の訳・他の古典の英訳との照合）を経ている。
 
 ## 底本と、本文の補い・訂正
 
@@ -83,11 +85,11 @@
 ## 権利とライセンス
 
 - **古典の文**（呉有性『温疫論』の本文、四庫全書の提要、秋吉質『温疫論私評』の評・細注と序跋、偶齋の注、付録の篇）：パブリックドメイン。電子テキストの多くは中醫笈成（CC0）による。
-- **このプロジェクトで新しく書いたもの**（句読点の付け直し、校異・校訂・注釈の説明、日本語訳、解説、YAML の情報など）：LLM（Claude）を使って作成したもので、CC BY-SA 4.0 で提供する。詳しくは `LICENSE`。
+- **このプロジェクトで新しく書いたもの**（句読点の付け直し、校異・校訂・注釈の説明、日本語訳、解説、英訳、YAML の情報など）：LLM（Claude）を使って作成したもので、CC BY-SA 4.0 で提供する。詳しくは `LICENSE`。
 - 訳と解説は LLM によるもので、誤りがありうる。臨床に用いる判断の根拠にはしないこと。
 
 ---
 
 ## English summary
 
-Structured edition of Wu Youxing's *Wenyi lun* (Treatise on Warm Epidemics, 1642), based on the old manuscript copy held by the National Library of China (digitized text from Zhongyi Jicheng). The text is divided into units by section: prefaces (6), volume 1 (50 sections), volume 2 (36 sections), and an appendix (10 sections found only in another edition). Each unit contains the punctuated classical text, textual variants and notes, the comments of the Japanese physician 秋吉質 (Akiyoshi; *Wenyi lun sihyō*, preface dated 1849), the notes of "Ouzhai" from another edition, and Japanese translations with explanatory notes. No English translation is included. Classical texts are in the public domain; new material is licensed under CC BY-SA 4.0. The translations were produced with an LLM and may contain errors; they are not medical advice.
+Structured edition of Wu Youxing's *Wenyi lun* (Treatise on Warm Epidemics, 1642), based on the old manuscript copy held by the National Library of China (digitized text from Zhongyi Jicheng). The text is divided into units by section: prefaces (6), volume 1 (50 sections), volume 2 (36 sections), and an appendix (10 sections found only in another edition). Each unit contains the punctuated classical text, textual variants and notes, the comments of the Japanese physician 秋吉質 (Akiyoshi Tadashi; *Onekiron shihyō*, preface dated 1849), the notes of "Ouzhai" from another edition, and Japanese and English translations with explanatory notes. Classical texts are in the public domain; new material is licensed under CC BY-SA 4.0. The translations were produced with an LLM and may contain errors; they are not medical advice.

@@ -4,7 +4,7 @@ title: 目次
 
 # 温疫論（呉有性）原文・私評・現代語訳
 
-明の呉有性『温疫論』（1642年、中醫笈成の舊鈔本）の原文を篇ごとの単位に分け、句読点を付けた原文、資料間の校異・注釈、秋吉質『温疫論私評』の評と細注、別本の偶齋の注（原文）、日本語訳と解説を組み合わせたもの。別本にだけある付録の篇（大頭瘟などの治法、王恆齊先生瘟病論、附辨舌法）も収める。各単位のページから日本語訳に移れる。
+明の呉有性『温疫論』（1642年、中醫笈成の舊鈔本）の原文を篇ごとの単位に分け、句読点を付けた原文、資料間の校異・注釈、秋吉質『温疫論私評』の評と細注、別本の偶齋の注（原文）、日本語訳と解説を組み合わせたもの。別本にだけある付録の篇（大頭瘟などの治法、王恆齊先生瘟病論、附辨舌法）も収める。各単位のページから日本語訳・英訳に移れる。
 
 - 作り方・資料・字体の方針：[README（GitHub）](https://github.com/medicalcloud/onekiron#readme)、[字体と変換の方針](字体と変換の方針.md)
 - 全データ（Markdown＋YAML）：[GitHub medicalcloud/onekiron](https://github.com/medicalcloud/onekiron)
@@ -17,4 +17,4 @@ title: 目次
 - [02 下巻](02_下巻/index.md)（雑気論〜諸家温疫正誤、36篇）
 - [03 付録](03_付録/index.md)（別本〔溫疫論_1〕だけにある10篇）
 
-*Wu Youxing's Wenyi lun (1642), with punctuated text, textual notes, the comments of 秋吉質 (Akiyoshi; Wenyi lun sihyō), the notes of Ouzhai from another edition, an appendix found only in that edition, and Japanese translations. Each unit page links to its translation.*
+*Wu Youxing's Wenyi lun (1642), with punctuated text, textual notes, the comments of 秋吉質 (Akiyoshi Tadashi; Onekiron shihyō), the notes of Ouzhai from another edition, an appendix found only in that edition, and Japanese and English translations. Each unit page links to its translations.*
