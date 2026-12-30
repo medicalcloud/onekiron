@@ -12,7 +12,7 @@ title: 目次
 
 明の呉有性『温疫論』（1642年、中醫笈成の旧鈔本）の原文を篇ごとの単位に分け、句読点を付けた原文、資料間の校異・注釈、秋吉質『温疫論私評』の評と細注、別本の偶斎の注（原文）、日本語訳と解説を組み合わせたもの。別本にだけある付録の篇（大頭瘟などの治法、王恒斉先生瘟病論、附弁舌法）も収める。各単位のページから日本語訳・英訳に移れる。
 
-- 作り方・資料・字体の方針：[README（GitHub）](https://github.com/medicalcloud/onekiron#readme)、[字体と変換の方針](字体と変換の方針.md)
+- 作り方・資料・字体の方針：[README（GitHub）](https://github.com/medicalcloud/onekiron#readme)
 - 全データ（Markdown＋YAML）：[GitHub medicalcloud/onekiron](https://github.com/medicalcloud/onekiron)
 - 姉妹編：[傷寒論](https://medicalcloud.github.io/shokanron/)、[金匱要略](https://medicalcloud.github.io/kinkiyoryaku/)、[黄帝内経](https://medicalcloud.github.io/koteidaikei/)、[神農本草経](https://medicalcloud.github.io/shinnohonzokyo/)、[和剤局方](https://medicalcloud.github.io/wazaikyokuho/)、[難経](https://medicalcloud.github.io/nangyo/)、[薬徴](https://medicalcloud.github.io/yakucho/)、[山海経](https://medicalcloud.github.io/sengaikyo/)、[脾胃論](https://medicalcloud.github.io/hiiron/)、[内外傷弁惑論](https://medicalcloud.github.io/naigaishobenwakuron/)、[本草綱目](https://medicalcloud.github.io/honzokomoku/)、[温熱論・湿熱病篇](https://medicalcloud.github.io/onnetsuron/)、[二十四史の医療の記事](https://medicalcloud.github.io/24shi/)
 
